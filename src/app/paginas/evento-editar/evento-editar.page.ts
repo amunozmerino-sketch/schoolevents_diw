@@ -18,12 +18,14 @@ import {CabeceraAtrasComponent} from "../../componentes/cabecera-atras/cabecera-
 import {EVENTOS_DETALLE} from "../../datos/eventos";
 import {CURSOS} from "../../datos/cursos";
 import {Curso} from "../../modelos/curso";
+import {BotonGuardarComponent} from "../../componentes/boton-guardar/boton-guardar.component";
+import {BotonCancelarComponent} from "../../componentes/boton-cancelar/boton-cancelar.component";
 
 @Component({
   selector: 'app-evento-editar',
   templateUrl: './evento-editar.page.html',
   styleUrls: ['./evento-editar.page.scss'],
-  imports: [IonContent, CommonModule, FormsModule, BotonAsistireComponent, BotonMeInteresaComponent, CabeceraAtrasComponent, IonIcon, IonTextarea, IonInput, IonList, IonItem, IonButton, IonCheckbox, IonSelect, IonSelectOption]
+  imports: [IonContent, CommonModule, FormsModule, BotonAsistireComponent, BotonMeInteresaComponent, CabeceraAtrasComponent, IonIcon, IonTextarea, IonInput, IonList, IonItem, IonButton, IonCheckbox, IonSelect, IonSelectOption, BotonGuardarComponent, BotonCancelarComponent]
 })
 export class EventoEditarPage implements OnInit {
   id = input<string>();

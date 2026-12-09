@@ -21,11 +21,14 @@
   <ol class="lista-numerada">
     <li>
       <ion-input
-        [counter]="true"
         [maxlength]=100
         mode="md"
         fill="outline">
       </ion-input>
+
+      <ion-button fill="clear">
+        <ion-icon name="trash" class="quitar-requisito"></ion-icon>
+      </ion-button>
     </li>
   </ol>
 
@@ -94,7 +97,7 @@
   <h2>Categoría</h2>
 
   <ion-select
-    class="seleccion"
+    class="seleccion ion-margin-bottom"
     [interfaceOptions]="{ size: 'auto' }"
     aria-label="Categoría"
     interface="popover"
@@ -108,4 +111,9 @@
     <ion-select-option value="Cultura">Cultura</ion-select-option>
     <ion-select-option value="Académico">Académico</ion-select-option>
   </ion-select>
+
+  <div class="flex-align-items-center formulario-botones">
+    <app-boton-cancelar></app-boton-cancelar>
+    <app-boton-guardar></app-boton-guardar>
+  </div>
 </ion-content>

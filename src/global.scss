@@ -161,3 +161,18 @@ app-carrusel-encabezado {
   margin-top: 1.5rem;
   margin-bottom: 0.5rem;
 }
+
+.formulario-botones {
+  gap: 0.5rem;
+}
+
+app-boton-guardar, app-boton-cancelar {
+  width: 100%;
+}
+
+.quitar-requisito {
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-left: 0.3rem;
+  color: black;
+}
