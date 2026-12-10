@@ -1,7 +1,6 @@
-<ion-header>
   <app-cabecera-atras [titulo]="'Notificaciones'"></app-cabecera-atras>
 
-  <ion-toolbar class="segmentos">
+  <ion-toolbar class="cabecera ion-no-padding segmentos">
     <ion-segment [(ngModel)]="filtro" class="segmento">
       <ion-segment-button value="todas">
         <ion-label>Todas</ion-label>
@@ -11,7 +10,6 @@
       </ion-segment-button>
     </ion-segment>
   </ion-toolbar>
-</ion-header>
 
 <ion-content class="ion-padding">
   <app-caja-notificacion [notificacionesGrupo]="hoy" [titulo]="'Hoy'"></app-caja-notificacion>

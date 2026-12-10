@@ -1,10 +1,10 @@
 <ion-header>
-  <ion-toolbar class="ion-no-padding">
+  <ion-toolbar class="ion-no-padding cabecera">
     <div class="flex-align-items-center ion-padding-horizontal busqueda-filtro">
       <ion-searchbar placeholder="Escribe el título del evento..." class="busqueda"></ion-searchbar>
       <ion-buttons slot="end">
         <ion-button id="abrir-filtros">
-          <ion-icon slot="icon-only" name="options-outline"></ion-icon>
+          <ion-icon class="icono-general" slot="icon-only" name="options-outline"></ion-icon>
         </ion-button>
       </ion-buttons>
     </div>
@@ -43,10 +43,10 @@
   <ion-modal #modal trigger="abrir-filtros" [initialBreakpoint]="0.5" [breakpoints]="[0, 0.5, 1]">
     <ng-template>
       <ion-header class="espacio">
-        <ion-toolbar class="ion-no-padding">
+        <ion-toolbar class="cabecera ion-no-padding">
           <div class="flex-align-items-center cabecera-filtro">
             <h1 class="titulo-pagina">Filtros</h1>
-            <ion-button fill="clear" (click)="modal.dismiss()">Cancelar</ion-button>
+            <ion-button color="primary" fill="clear" (click)="modal.dismiss()">Cancelar</ion-button>
           </div>
         </ion-toolbar>
       </ion-header>
