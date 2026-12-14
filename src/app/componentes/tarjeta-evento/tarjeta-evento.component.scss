@@ -24,6 +24,10 @@ ion-icon {
   gap: 0.6rem;
 }
 
+.tarjeta-dato p, .tarjeta-dato ion-icon {
+  color: var(--ion-text-color-step-200);
+}
+
 .tarjeta-botones {
   gap: 0.6rem;
 }

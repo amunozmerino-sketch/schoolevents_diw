@@ -1,8 +1,21 @@
 // For information on how to create your own theme, please refer to:
 // https://ionicframework.com/docs/theming/
 /* ===== MODO CLARO ===== */
-/* ===== MODO CLARO ===== */
 :root {
+  --app-color-guardar: #3FCC32;
+  --app-color-guardar-rgb: 63, 204, 50;
+  --app-color-guardar-contrast: #FFFFFF;
+  --app-color-guardar-contrast-rgb: 255, 255, 255;
+  --app-color-guardar-shade: #37b42c;
+  --app-color-guardar-tint: #52d147;
+
+  --app-color-crear: #00bf00;
+  --app-color-crear-rgb: 0, 191, 0;
+  --app-color-crear-contrast: #FFFFFF;
+  --app-color-crear-contrast-rgb: 255, 255, 255;
+  --app-color-crear-shade: #00a800;
+  --app-color-crear-tint: #1ac51a;
+
   --app-color-info: #004AAD;
   --app-color-info-rgb: 0, 74, 173;
   --app-color-info-contrast: #FFFFFF;

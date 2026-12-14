@@ -25,7 +25,8 @@ p {
 }
 
 ion-datetime {
-  border: var(--ion-text-color);
+  --background: var(--ion-card-background);
+  border: 1px var(--ion-text-color-step-900) solid;
   border-radius: 10px;
 }
 

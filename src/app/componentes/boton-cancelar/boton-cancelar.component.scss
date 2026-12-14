@@ -10,6 +10,6 @@ ion-button {
   --padding-top: 16px;
   --padding-bottom: 16px;
   --border-radius: 0.3rem;
-  --background: #FF3131;
+  --background: var(--ion-color-danger);
   --color: white;
 }
