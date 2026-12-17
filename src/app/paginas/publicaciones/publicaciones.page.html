@@ -1,9 +1,7 @@
 @if (evento(); as e) {
   <div class="flex-align-items-center ion-justify-content-between">
-    <app-cabecera-atras [titulo]="e.titulo"></app-cabecera-atras>
-    <ion-button routerLink="crear" class="ion-margin-end boton-crear" size="small">
-      <ion-icon name="add-outline" slot="icon-only"></ion-icon>
-    </ion-button>
+    <app-cabecera-atras class="atras-espaciado" [titulo]="e.titulo"></app-cabecera-atras>
+    <app-boton-crear class="ion-margin-end"></app-boton-crear>
   </div>
 
   <ion-content>

@@ -1,13 +1,13 @@
 @if (evento(); as e) {
-  <app-cabecera-atras [titulo]="'Editar evento'"></app-cabecera-atras>
+  <app-cabecera-atras class="atras-espaciado" [titulo]="'Editar evento'"></app-cabecera-atras>
 
-  <ion-content class="ion-padding">
+  <ion-content class="espaciado-formulario">
     <div class="imagen-editable">
       <img [src]="e.foto" [alt]="e.titulo" class="imagen-evento" loading="lazy">
 
       <ion-button class="flex-align-items-center boton-cambiar">
         <ion-icon class="boton-cambiar-icono" name="image"></ion-icon>
-        Cambiar imagen
+        <p>Cambiar imagen</p>
       </ion-button>
     </div>
 

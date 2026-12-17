@@ -18,12 +18,13 @@ import {FOTOS_PUBLICACION} from "../../datos/fotos-publicacion";
 import {CabeceraAtrasComponent} from "../../componentes/cabecera-atras/cabecera-atras.component";
 import {EVENTOS_GALERIA} from "../../datos/eventos";
 import {RouterLink} from "@angular/router";
+import {BotonCrearComponent} from "../../componentes/boton-crear/boton-crear.component";
 
 @Component({
   selector: 'app-publicaciones',
   templateUrl: './publicaciones.page.html',
   styleUrls: ['./publicaciones.page.scss'],
-  imports: [IonContent, CommonModule, FormsModule, CabeceraAtrasComponent, IonButton, IonIcon, IonAvatar, IonPopover, IonList, IonItem, IonLabel, IonRouterLink, RouterLink]
+  imports: [IonContent, CommonModule, FormsModule, CabeceraAtrasComponent, IonButton, IonIcon, IonAvatar, IonPopover, IonList, IonItem, IonLabel, IonRouterLink, RouterLink, BotonCrearComponent]
 })
 export class PublicacionesPage implements OnInit {
   id = input<string>();

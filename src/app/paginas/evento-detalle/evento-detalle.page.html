@@ -1,7 +1,7 @@
 @if (evento(); as e) {
-  <app-cabecera-atras [titulo]="e.titulo"></app-cabecera-atras>
+  <app-cabecera-atras class="atras-espaciado" [titulo]="e.titulo"></app-cabecera-atras>
 
-  <ion-content class="ion-padding">
+  <ion-content>
     <img [src]="e.foto" [alt]="e.titulo" loading="lazy">
 
     <div class="flex-align-items-center ion-justify-content-between info">

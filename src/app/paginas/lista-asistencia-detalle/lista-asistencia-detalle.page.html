@@ -1,5 +1,5 @@
 @if (evento(); as e) {
-  <app-cabecera-atras [titulo]="e.titulo"></app-cabecera-atras>
+  <app-cabecera-atras class="atras-espaciado" [titulo]="e.titulo"></app-cabecera-atras>
 
   <ion-content>
       @for (usuario of usuarios; track usuario.id) {

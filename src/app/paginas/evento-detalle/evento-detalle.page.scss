@@ -33,13 +33,13 @@ li {
 }
 
 .inscritos {
-  color: #029f18;
-  background: color-mix(in srgb, #029f18 15%, transparent);
+  color: var(--ion-color-success);
+  background: color-mix(in srgb, var(--ion-color-success) 15%, transparent);
 }
 
 .en-espera {
-  color: #e10012;
-  background: color-mix(in srgb, #e10012 15%, transparent);
+  color: var(--ion-color-danger);
+  background: color-mix(in srgb, var(--ion-color-danger) 15%, transparent);
 }
 
 .info {

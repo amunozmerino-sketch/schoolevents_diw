@@ -1,4 +1,4 @@
-<ion-header>
+<ion-header class="filtro">
   <ion-toolbar class="ion-no-padding cabecera">
     <div class="flex-align-items-center ion-padding-horizontal busqueda-filtro">
       <ion-searchbar placeholder="Escribe el título del evento..." class="busqueda"></ion-searchbar>
@@ -50,7 +50,7 @@
           </div>
         </ion-toolbar>
       </ion-header>
-      <ion-content class="espacio">
+      <ion-content class="espacio-filtro">
         <h2 class="encabezado-filtro margen-filtro cursos-filtro">Cursos</h2>
         <div class="ion-display-flex ion-flex-column cursos">
           @for (curso of cursos; track curso.id) {

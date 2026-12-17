@@ -1,5 +1,10 @@
-app-cabecera-atras{
-  padding: 0.5rem;
+app-cabecera-atras {
+  padding-top: 1rem;
+  padding-bottom: 0.25rem;
+}
+
+.notificaciones-espaciado {
+  --padding-top: 0.75rem;
 }
 
 .segmentos {

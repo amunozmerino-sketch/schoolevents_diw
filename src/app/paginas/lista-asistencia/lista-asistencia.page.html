@@ -1,10 +1,6 @@
-<ion-header class="ion-padding-horizontal ion-padding-top">
-  <ion-toolbar class="ion-no-padding cabecera">
-    <h1 class="titulo-pagina">Listas de asistencia</h1>
-  </ion-toolbar>
-</ion-header>
+<app-cabecera [titulo]="'Listas de asistencia'"></app-cabecera>
 
-<ion-content class="ion-padding-top">
+<ion-content>
   @for (evento of eventos; track evento.id) {
     <div class="flex-align-items-center ion-justify-content-between chip-evento" [style.--color-categoria]="evento.categoria.color">
       <div class="flex-align-items-center chip-evento-info">

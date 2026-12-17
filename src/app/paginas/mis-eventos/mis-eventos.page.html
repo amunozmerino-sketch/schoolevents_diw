@@ -1,16 +1,12 @@
-<ion-header class="ion-padding-horizontal ion-padding-top">
-  <ion-toolbar class="ion-no-padding cabecera">
-    <div class="flex-align-items-center ion-justify-content-between">
-      <h1 class="titulo-pagina">Mis eventos</h1>
-      <ion-button routerLink="crear" class="boton-crear" size="small">
-        <ion-icon name="add-outline" slot="icon-only"></ion-icon>
-      </ion-button>
-    </div>
-  </ion-toolbar>
+<ion-header class="cabecera-espaciado ion-padding-bottom">
+  <div class="flex-align-items-center ion-justify-content-between">
+    <h1 class="titulo-pagina">Mis eventos</h1>
+    <app-boton-crear></app-boton-crear>
+  </div>
 </ion-header>
 
 <ion-content>
-  <h2>Publicados</h2>
+  <h2 class="encabezado-mis-eventos">Publicados</h2>
 
   @for (evento of eventos; track evento.id) {
     <div class="flex-align-items-center ion-justify-content-between chip-evento" [style.--color-categoria]="evento.categoria.color">

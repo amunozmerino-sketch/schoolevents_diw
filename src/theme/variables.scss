@@ -2,20 +2,6 @@
 // https://ionicframework.com/docs/theming/
 /* ===== MODO CLARO ===== */
 :root {
-  --app-color-guardar: #3FCC32;
-  --app-color-guardar-rgb: 63, 204, 50;
-  --app-color-guardar-contrast: #FFFFFF;
-  --app-color-guardar-contrast-rgb: 255, 255, 255;
-  --app-color-guardar-shade: #37b42c;
-  --app-color-guardar-tint: #52d147;
-
-  --app-color-crear: #00bf00;
-  --app-color-crear-rgb: 0, 191, 0;
-  --app-color-crear-contrast: #FFFFFF;
-  --app-color-crear-contrast-rgb: 255, 255, 255;
-  --app-color-crear-shade: #00a800;
-  --app-color-crear-tint: #1ac51a;
-
   --app-color-info: #004AAD;
   --app-color-info-rgb: 0, 74, 173;
   --app-color-info-contrast: #FFFFFF;
@@ -44,12 +30,12 @@
   --ion-color-tertiary-shade: #5F44C5;
   --ion-color-tertiary-tint: #7B5FE3;
 
-  --ion-color-success: #00BF63;
-  --ion-color-success-rgb: 0, 191, 99;
-  --ion-color-success-contrast: #1A1D23;
-  --ion-color-success-contrast-rgb: 26, 29, 35;
-  --ion-color-success-shade: #00A857;
-  --ion-color-success-tint: #1AC573;
+  --ion-color-success: #32CC49;
+  --ion-color-success-rgb: 50,204,73;
+  --ion-color-success-contrast: #000000;
+  --ion-color-success-contrast-rgb: 0,0,0;
+  --ion-color-success-shade: #2CB440;
+  --ion-color-success-tint: #47D15B;
 
   --ion-color-warning: #FFC300;
   --ion-color-warning-rgb: 255, 195, 0;
@@ -122,54 +108,54 @@
 
 /* ===== MODO OSCURO: colores ===== */
 :root.ion-palette-dark {
-  --app-color-info: #8AB8FF;
-  --app-color-info-rgb: 138, 184, 255;
-  --app-color-info-contrast: #1A1D23;
-  --app-color-info-contrast-rgb: 26, 29, 35;
-  --app-color-info-shade: #79A2E0;
-  --app-color-info-tint: #96BFFF;
+  --ion-color-info: #70ACFF;
+  --ion-color-info-rgb: 112, 172, 255;
+  --ion-color-info-contrast: #1A1D23;
+  --ion-color-info-contrast-rgb: 26, 29, 35;
+  --ion-color-info-shade: #6397E0;
+  --ion-color-info-tint: #7EB4FF;
 
-  --ion-color-primary: #4D94FF;
-  --ion-color-primary-rgb: 77, 148, 255;
+  --ion-color-primary: #3388FF;
+  --ion-color-primary-rgb: 51, 136, 255;
   --ion-color-primary-contrast: #1A1D23;
   --ion-color-primary-contrast-rgb: 26, 29, 35;
-  --ion-color-primary-shade: #4482E0;
-  --ion-color-primary-tint: #5F9FFF;
+  --ion-color-primary-shade: #2D78E0;
+  --ion-color-primary-tint: #4794FF;
 
-  --ion-color-secondary: #33BBD1;
-  --ion-color-secondary-rgb: 51, 187, 209;
+  --ion-color-secondary: #13C8EC;
+  --ion-color-secondary-rgb: 19, 200, 236;
   --ion-color-secondary-contrast: #1A1D23;
   --ion-color-secondary-contrast-rgb: 26, 29, 35;
-  --ion-color-secondary-shade: #2DA5B8;
-  --ion-color-secondary-tint: #47C2D6;
+  --ion-color-secondary-shade: #11B0D0;
+  --ion-color-secondary-tint: #2BCEEE;
 
-  --ion-color-tertiary: #9D86F5;
-  --ion-color-tertiary-rgb: 157, 134, 245;
+  --ion-color-tertiary: #9271F4;
+  --ion-color-tertiary-rgb: 146, 113, 244;
   --ion-color-tertiary-contrast: #1A1D23;
   --ion-color-tertiary-contrast-rgb: 26, 29, 35;
-  --ion-color-tertiary-shade: #8A76D8;
-  --ion-color-tertiary-tint: #A792F6;
+  --ion-color-tertiary-shade: #8063D7;
+  --ion-color-tertiary-tint: #9D7FF5;
 
-  --ion-color-success: #2FD485;
-  --ion-color-success-rgb: 47, 212, 133;
+  --ion-color-success: #33CC4D;
+  --ion-color-success-rgb: 51, 204, 77;
   --ion-color-success-contrast: #1A1D23;
   --ion-color-success-contrast-rgb: 26, 29, 35;
-  --ion-color-success-shade: #29BB75;
-  --ion-color-success-tint: #44D891;
+  --ion-color-success-shade: #2DB444;
+  --ion-color-success-tint: #47D15F;
 
-  --ion-color-warning: #FFD147;
-  --ion-color-warning-rgb: 255, 209, 71;
+  --ion-color-warning: #FFC929;
+  --ion-color-warning-rgb: 255, 201, 41;
   --ion-color-warning-contrast: #1A1D23;
   --ion-color-warning-contrast-rgb: 26, 29, 35;
-  --ion-color-warning-shade: #E0B83E;
-  --ion-color-warning-tint: #FFD659;
+  --ion-color-warning-shade: #E0B124;
+  --ion-color-warning-tint: #FFCE3E;
 
-  --ion-color-danger: #FF6B6B;
-  --ion-color-danger-rgb: 255, 107, 107;
+  --ion-color-danger: #FF4747;
+  --ion-color-danger-rgb: 255, 71, 71;
   --ion-color-danger-contrast: #1A1D23;
   --ion-color-danger-contrast-rgb: 26, 29, 35;
-  --ion-color-danger-shade: #E05E5E;
-  --ion-color-danger-tint: #FF7A7A;
+  --ion-color-danger-shade: #E03E3E;
+  --ion-color-danger-tint: #FF5959;
 }
 
 /* ===== MODO OSCURO: fondos, texto y barras ===== */

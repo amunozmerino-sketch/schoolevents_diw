@@ -2,3 +2,9 @@ ion-avatar {
   width: 80px;
   height: 80px;
 }
+
+.lista-borde {
+  border-radius: 0.5rem;
+  padding: 0.25rem;
+  border: 1px var(--ion-text-color-step-900) solid;
+}

@@ -33,8 +33,8 @@
  */
 
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
-/* @import "@ionic/angular/css/palettes/dark.class.css"; */
-@import '@ionic/angular/css/palettes/dark.class.css';
+@import "@ionic/angular/css/palettes/dark.class.css";
+/* @import '@ionic/angular/css/palettes/dark.system.css'; */
 
 ion-header.header-md {
   box-shadow: none;
@@ -51,7 +51,7 @@ ion-content {
   --padding-bottom: 1.5rem;
 }
 
-h1, ion-title {
+h1 {
   margin: 0;
   font-size: 1.25rem;
 }
@@ -146,16 +146,6 @@ ion-popover.popover-ajustado {
   font-weight: bolder;
 }
 
-.boton-crear {
-  --border-radius: 4px;
-  --background: var(--app-color-crear);
-}
-
-.boton-crear ion-icon {
-  font-size: 1.9rem;
-  color: white;
-}
-
 .imagen-nueva {
   border: 2px var(--ion-text-color) dashed;
   aspect-ratio: 16 / 9;
@@ -168,8 +158,7 @@ ion-popover.popover-ajustado {
 
 .formulario-botones {
   padding-top: 0.5rem;
-  padding-bottom: 1rem;
-  gap: 0.5rem;
+  gap: 0.75rem;
 }
 
 .formulario-categoria {
@@ -183,14 +172,22 @@ ion-popover.popover-ajustado {
   color: var(--ion-color-danger);
 }
 
-.atras-padding {
+.atras-espaciado {
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
+}
+
+.encabezado-mis-eventos {
+  margin-top: 0;
 }
 
 .cabecera {
   --background: var(--ion-background-color);
   --color: var(--ion-text-color);
+}
+
+.cabecera-espaciado {
+  padding: 1rem;
 }
 
 .icono-general {

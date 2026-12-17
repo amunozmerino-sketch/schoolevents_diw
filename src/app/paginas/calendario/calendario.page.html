@@ -1,11 +1,7 @@
-<ion-header class="ion-padding-horizontal ion-padding-top">
-  <ion-toolbar class="ion-no-padding cabecera">
-    <h1 class="titulo-pagina">Calendario</h1>
-  </ion-toolbar>
-</ion-header>
+<app-cabecera [titulo]="'Calendario'"></app-cabecera>
 
 <ion-content>
-  <div class="ion-display-flex ion-justify-content-center">
+  <div class="ion-display-flex ion-justify-content-center ion-padding-bottom">
     <ion-datetime class="calendario" presentation="date" mode="ios"></ion-datetime>
   </div>
 

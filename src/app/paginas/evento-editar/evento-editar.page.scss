@@ -63,8 +63,13 @@ ion-button {
   --padding-start: 0.6rem;
   --padding-end: 0.6rem;
   --border-radius: 0.3rem;
+  color: #E6E9EF;
   right: 12px;
   bottom: 12px;
+}
+
+.boton-cambiar p {
+  margin: 0;
 }
 
 .boton-cambiar-icono {
